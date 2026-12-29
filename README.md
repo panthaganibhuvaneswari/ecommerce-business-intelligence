@@ -82,6 +82,16 @@ The Tableau dashboard includes:
 - Top 10 Sellers
 - Customer Review Distribution
 
+## Dashboard Screenshots
+
+### Excel Dashboard
+
+![Excel Dashboard](reports/Ecommerce_Business_Intelligence_Dashboard.png)
+
+### Tableau Dashboard
+
+![Tableau Dashboard](reports/E-Commerce%20Business%20Intelligence%20Dashboard.png)
+
 ## Project Structure
 
 ```text
